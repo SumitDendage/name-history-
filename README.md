@@ -2,6 +2,13 @@
 
 **Find a name that fits what you’re building.**
 
+<!-- live:start -->
+[![Live demo](https://img.shields.io/badge/Live%20demo-sumitdendage--nameforge.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://sumitdendage-nameforge.netlify.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Live demo: [sumitdendage-nameforge.netlify.app](https://sumitdendage-nameforge.netlify.app)**
+<!-- live:end -->
+
 [![CI](https://github.com/SumitDendage/name-history-/actions/workflows/ci.yml/badge.svg)](https://github.com/SumitDendage/name-history-/actions/workflows/ci.yml)
 
 NameForge AI is a cinematic AI naming studio for clients in India and around the world. Describe what you're naming (a social account, gaming profile, personal brand, business, creator channel or project), pick a market and a style, and get **12 distinct names**, each with a one-line reason and checked against the rules you set.
